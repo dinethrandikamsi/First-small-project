@@ -1,0 +1,32 @@
+product_id,name,price,gender,category,image_url,rating
+1,Premium Business Suit,399.99,Male,Men's Formal,https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=500,4.8
+2,Silk Dress Shirt,89.99,Male,Men's Formal,https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500,4.6
+3,Classic Leather Oxford Shoes,179.99,Male,Men's Formal,https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=500,4.7
+4,Wool Blend Blazer,249.99,Male,Men's Formal,https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=500,4.5
+5,Formal Trousers,79.99,Male,Men's Formal,https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=500,4.4
+6,Cotton Henley T-Shirt,34.99,Male,Men's Casual,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500,4.3
+7,Denim Jacket,89.99,Male,Men's Casual,https://images.unsplash.com/photo-1551537482-f2075a1d41f2?w=500,4.6
+8,Cargo Shorts,44.99,Male,Men's Casual,https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500,4.2
+9,Casual Sneakers,79.99,Male,Men's Casual,https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500,4.5
+10,Graphic Hoodie,54.99,Male,Men's Casual,https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500,4.4
+11,Embroidered Silk Saree,189.99,Female,Women's Ethnic,https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500,4.9
+12,Designer Anarkali Suit,159.99,Female,Women's Ethnic,https://images.unsplash.com/photo-1583391733981-5de5decb3e0d?w=500,4.7
+13,Traditional Lehenga Choli,249.99,Female,Women's Ethnic,https://images.unsplash.com/photo-1591561954557-26941169b49e?w=500,4.8
+14,Cotton Kurti,45.99,Female,Women's Ethnic,https://images.unsplash.com/photo-1612722432474-b971cdcea546?w=500,4.5
+15,Banarasi Saree,299.99,Female,Women's Ethnic,https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=500,5.0
+16,Floral Summer Dress,69.99,Female,Women's Western,https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500,4.4
+17,High-Waisted Jeans,79.99,Female,Women's Western,https://images.unsplash.com/photo-1582418702059-97ebafb35d09?w=500,4.6
+18,Leather Jacket,179.99,Female,Women's Western,https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500,4.7
+19,Silk Blouse,54.99,Female,Women's Western,https://images.unsplash.com/photo-1564859228273-274232fdb516?w=500,4.3
+20,Pencil Skirt,59.99,Female,Women's Western,https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=500,4.5
+21,Luxury Chronograph Watch,449.99,Male,Watches,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500,4.8
+22,Smart Fitness Watch,199.99,Unisex,Watches,https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500,4.6
+23,Classic Leather Watch,159.99,Female,Watches,https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500,4.7
+24,Sports Digital Watch,89.99,Male,Watches,https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=500,4.4
+25,Designer Wrist Watch,299.99,Female,Watches,https://images.unsplash.com/photo-1533139502658-0198f920d8e8?w=500,4.9
+26,Leather Messenger Bag,129.99,Male,Bags,https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500,4.5
+27,Designer Handbag,199.99,Female,Bags,https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500,4.8
+28,Canvas Backpack,59.99,Unisex,Bags,https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500,4.3
+29,Crossbody Bag,79.99,Female,Bags,https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500,4.6
+30,Travel Duffel Bag,89.99,Male,Bags,https://images.unsplash.com/photo-1547949003-9792a18a2601?w=500,4.4
+
